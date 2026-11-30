@@ -1,18 +1,18 @@
 {
     "responseHeader": {
         "status": 0,
-        "QTime": 318,
+        "QTime": 458,
         "params": {
             "q": "first_author:peca, alessandro",
             "fl": "title,author,date,citation_count,bibcode,publisher",
             "start": "0",
-            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b04aa5a-07a24b8d74ac403b1b0647d5",
+            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b0df561-26226a9d0690bd95576e2beb",
             "rows": "200",
             "wt": "json"
         }
     },
     "response": {
-        "numFound": 22,
+        "numFound": 21,
         "start": 0,
         "numFoundExact": true,
         "docs": [
@@ -118,29 +118,6 @@
                 "publisher": "IOP"
             },
             {
-                "bibcode": "2021ApJ...906...90P",
-                "citation_count": 30,
-                "author": [
-                    "Peca, Alessandro",
-                    "Vignali, Cristian",
-                    "Gilli, Roberto",
-                    "Mignoli, Marco",
-                    "Nanni, Riccardo",
-                    "Marchesi, Stefano",
-                    "Bolzonella, Micol",
-                    "Brusa, Marcella",
-                    "Cappelluti, Nico",
-                    "Comastri, Andrea",
-                    "Lanzuisi, Giorgio",
-                    "Vito, Fabio"
-                ],
-                "date": "2021-01-01T00:00:00Z",
-                "title": [
-                    "X-Ray Redshifts for Obscured AGN: A Case Study in the J1030 Deep Field"
-                ],
-                "publisher": "IOP"
-            },
-            {
                 "bibcode": "2026arXiv260904322P",
                 "author": [
                     "Peca, Alessandro",
@@ -183,8 +160,30 @@
                 "citation_count": 1
             },
             {
+                "bibcode": "2021ApJ...906...90P",
+                "citation_count": 30,
+                "author": [
+                    "Peca, Alessandro",
+                    "Vignali, Cristian",
+                    "Gilli, Roberto",
+                    "Mignoli, Marco",
+                    "Nanni, Riccardo",
+                    "Marchesi, Stefano",
+                    "Bolzonella, Micol",
+                    "Brusa, Marcella",
+                    "Cappelluti, Nico",
+                    "Comastri, Andrea",
+                    "Lanzuisi, Giorgio",
+                    "Vito, Fabio"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "title": [
+                    "X-Ray Redshifts for Obscured AGN: A Case Study in the J1030 Deep Field"
+                ],
+                "publisher": "IOP"
+            },
+            {
                 "bibcode": "2024Univ...10..245P",
-                "citation_count": 7,
                 "author": [
                     "Peca, Alessandro",
                     "Cappelluti, Nico",
@@ -196,33 +195,12 @@
                 "title": [
                     "X-ray Redshifts for Obscured Active Galactic Nuclei with AXIS Deep and Intermediate Surveys"
                 ],
-                "publisher": "MDPI"
-            },
-            {
-                "bibcode": "2026arXiv260903019P",
-                "author": [
-                    "Peca, Alessandro",
-                    "Koss, Michael J.",
-                    "Serafinelli, Roberto",
-                    "Urry, C. Megan",
-                    "Ricci, Claudio",
-                    "Fukumura, Keigo",
-                    "Gaspari, Massimo",
-                    "Kammoun, Elias",
-                    "Tortosa, Alessia",
-                    "Cerini, Giulia",
-                    "Boorman, Peter G.",
-                    "Mushotzky, Richard",
-                    "D'Amato, Quirino"
-                ],
-                "date": "2026-09-01T00:00:00Z",
-                "title": [
-                    "Multi-epoch Detection of an Ultra-fast Inflow in ESP 39607: Evidence for an Accretion Cascade"
-                ],
-                "citation_count": 1
+                "publisher": "MDPI",
+                "citation_count": 7
             },
             {
                 "bibcode": "2026ApJ..1011...25P",
+                "citation_count": 1,
                 "author": [
                     "Peca, Alessandro",
                     "Koss, Michael J.",
@@ -246,7 +224,7 @@
             }
         ]
     },
-    "allocatedBytes": 53608960,
+    "allocatedBytes": 50514208,
     "filtered": "true",
     "access_modality": "api"
 }

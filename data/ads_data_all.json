@@ -1,18 +1,18 @@
 {
     "responseHeader": {
         "status": 0,
-        "QTime": 185,
+        "QTime": 566,
         "params": {
             "q": "author:peca, alessandro",
             "fl": "title,author,date,citation_count,bibcode,publisher",
             "start": "0",
-            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b04aa5a-08a4e0f753fefc892fff1f23",
+            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b0df562-5986c97a4e6f56643e9c561b",
             "rows": "200",
             "wt": "json"
         }
     },
     "response": {
-        "numFound": 87,
+        "numFound": 86,
         "start": 0,
         "numFoundExact": true,
         "docs": [
@@ -425,38 +425,8 @@
                 "citation_count": 19
             },
             {
-                "bibcode": "2025ApJ...981..202M",
-                "citation_count": 15,
-                "author": [
-                    "Magno, Macon",
-                    "Smith, Krista L.",
-                    "Wong, O. Ivy",
-                    "Mushotzky, Richard",
-                    "Vogel, Stuart",
-                    "Koss, Michael J.",
-                    "Ricci, Claudio",
-                    "Oh, Kyuseok",
-                    "Chang, Chin-Shin",
-                    "Barcos-Mu\u00f1oz, Loreto",
-                    "Bauer, Franz E.",
-                    "Peca, Alessandro",
-                    "Kakkad, Darshan",
-                    "Caglar, Turgay",
-                    "Trakhtenbrot, Benny",
-                    "Harrison, Fiona",
-                    "Stern, Daniel",
-                    "Urry, C. Megan",
-                    "Powell, Merry"
-                ],
-                "date": "2025-03-01T00:00:00Z",
-                "title": [
-                    "BASS. XLVII. 22 GHz Radio Atlas of Swift-BAT Selected AGN"
-                ],
-                "publisher": "IOP"
-            },
-            {
                 "bibcode": "2025A&A...703A..36L",
-                "citation_count": 31,
+                "citation_count": 32,
                 "author": [
                     "Loiacono, Federica",
                     "Gilli, Roberto",
@@ -489,6 +459,36 @@
                     "A big red dot at cosmic noon"
                 ],
                 "publisher": "EDP"
+            },
+            {
+                "bibcode": "2025ApJ...981..202M",
+                "citation_count": 15,
+                "author": [
+                    "Magno, Macon",
+                    "Smith, Krista L.",
+                    "Wong, O. Ivy",
+                    "Mushotzky, Richard",
+                    "Vogel, Stuart",
+                    "Koss, Michael J.",
+                    "Ricci, Claudio",
+                    "Oh, Kyuseok",
+                    "Chang, Chin-Shin",
+                    "Barcos-Mu\u00f1oz, Loreto",
+                    "Bauer, Franz E.",
+                    "Peca, Alessandro",
+                    "Kakkad, Darshan",
+                    "Caglar, Turgay",
+                    "Trakhtenbrot, Benny",
+                    "Harrison, Fiona",
+                    "Stern, Daniel",
+                    "Urry, C. Megan",
+                    "Powell, Merry"
+                ],
+                "date": "2025-03-01T00:00:00Z",
+                "title": [
+                    "BASS. XLVII. 22 GHz Radio Atlas of Swift-BAT Selected AGN"
+                ],
+                "publisher": "IOP"
             },
             {
                 "bibcode": "2025ApJ...990....3P",
@@ -552,7 +552,6 @@
             },
             {
                 "bibcode": "2019A&A...632A..26G",
-                "citation_count": 39,
                 "author": [
                     "Gilli, R.",
                     "Mignoli, M.",
@@ -587,7 +586,8 @@
                 "title": [
                     "Discovery of a galaxy overdensity around a powerful, heavily obscured FRII radio galaxy at z = 1.7: star formation promoted by large-scale AGN feedback?"
                 ],
-                "publisher": "EDP"
+                "publisher": "EDP",
+                "citation_count": 40
             },
             {
                 "bibcode": "2025ApJ...990...86G",
@@ -621,7 +621,7 @@
                     "BASS. LIII. The Eddington Ratio as the Primary Regulator of the Fraction of X-Ray Emission in Active Galactic Nuclei"
                 ],
                 "publisher": "IOP",
-                "citation_count": 11
+                "citation_count": 12
             },
             {
                 "bibcode": "2025ApJ...991..116W",
@@ -672,6 +672,29 @@
                 "date": "2025-03-01T00:00:00Z",
                 "title": [
                     "Estimating Black Hole Masses in Obscured Active Galactic Nuclei from X-Ray and Optical Emission Line Luminosities"
+                ],
+                "publisher": "IOP"
+            },
+            {
+                "bibcode": "2024ApJ...974..156P",
+                "citation_count": 14,
+                "author": [
+                    "Peca, Alessandro",
+                    "Cappelluti, Nico",
+                    "LaMassa, Stephanie",
+                    "Urry, C. Megan",
+                    "Moscetti, Massimo",
+                    "Marchesi, Stefano",
+                    "Sanders, David",
+                    "Auge, Connor",
+                    "Ghosh, Aritra",
+                    "Ananna, Tonima Tasnim",
+                    "Torres-Alb\u00e0, N\u00faria",
+                    "Treister, Ezequiel"
+                ],
+                "date": "2024-10-01T00:00:00Z",
+                "title": [
+                    "Stripe 82-XL: The \u223c54.8 deg<SUP>2</SUP> and \u223c18.8 Ms Chandra and XMM-Newton Point-source Catalog and Number of Counts"
                 ],
                 "publisher": "IOP"
             },
@@ -753,29 +776,6 @@
                 "publisher": "IOP"
             },
             {
-                "bibcode": "2024ApJ...974..156P",
-                "citation_count": 14,
-                "author": [
-                    "Peca, Alessandro",
-                    "Cappelluti, Nico",
-                    "LaMassa, Stephanie",
-                    "Urry, C. Megan",
-                    "Moscetti, Massimo",
-                    "Marchesi, Stefano",
-                    "Sanders, David",
-                    "Auge, Connor",
-                    "Ghosh, Aritra",
-                    "Ananna, Tonima Tasnim",
-                    "Torres-Alb\u00e0, N\u00faria",
-                    "Treister, Ezequiel"
-                ],
-                "date": "2024-10-01T00:00:00Z",
-                "title": [
-                    "Stripe 82-XL: The \u223c54.8 deg<SUP>2</SUP> and \u223c18.8 Ms Chandra and XMM-Newton Point-source Catalog and Number of Counts"
-                ],
-                "publisher": "IOP"
-            },
-            {
                 "bibcode": "2025ApJ...989...84P",
                 "citation_count": 8,
                 "author": [
@@ -792,53 +792,6 @@
                     "NuSTAR Detection of an Absorption Feature in ESP 39607: Evidence for an Ultrafast Inflow?"
                 ],
                 "publisher": "IOP"
-            },
-            {
-                "bibcode": "2026A&A...708A.121S",
-                "citation_count": 4,
-                "author": [
-                    "Satheesh-Sheeba, S.",
-                    "Assef, R. J.",
-                    "Anguita, T.",
-                    "S\u00e1nchez-S\u00e1ez, P.",
-                    "Shirley, R.",
-                    "Ananna, T. T.",
-                    "Bauer, F. E.",
-                    "Bobrick, A.",
-                    "Bornancini, C. G.",
-                    "Bosman, S. E. I.",
-                    "Brandt, W. N.",
-                    "De Cicco, D.",
-                    "Czerny, B.",
-                    "Fatovi\u0107, M.",
-                    "Ichikawa, K.",
-                    "Ili\u0107, D.",
-                    "Kova\u010devi\u0107, A. B.",
-                    "Li, G.",
-                    "Liao, M.",
-                    "Rojas-Lilay\u00fa, A.",
-                    "Marculewicz, M.",
-                    "Marsango, D.",
-                    "Mazzucchelli, C.",
-                    "Mkrtchyan, T.",
-                    "Panda, S.",
-                    "Peca, A.",
-                    "Rani, B.",
-                    "Ricci, C.",
-                    "Richards, G. T.",
-                    "Salvato, M.",
-                    "Schneider, D. P.",
-                    "Temple, M. J.",
-                    "Tombesi, F.",
-                    "Yu, W.",
-                    "Yoon, I.",
-                    "Zou, F."
-                ],
-                "date": "2026-04-01T00:00:00Z",
-                "title": [
-                    "VAR-PZ: Constraining the photometric redshifts of quasars using variability"
-                ],
-                "publisher": "EDP"
             },
             {
                 "bibcode": "2026A&A...710A..56V",
@@ -889,6 +842,53 @@
                 "date": "2026-05-01T00:00:00Z",
                 "title": [
                     "AGILE: An end-to-end Rubin-LSST simulation of active galactic nuclei, galaxies, and stars: I. Software description and first data release"
+                ],
+                "publisher": "EDP"
+            },
+            {
+                "bibcode": "2026A&A...708A.121S",
+                "citation_count": 5,
+                "author": [
+                    "Satheesh-Sheeba, S.",
+                    "Assef, R. J.",
+                    "Anguita, T.",
+                    "S\u00e1nchez-S\u00e1ez, P.",
+                    "Shirley, R.",
+                    "Ananna, T. T.",
+                    "Bauer, F. E.",
+                    "Bobrick, A.",
+                    "Bornancini, C. G.",
+                    "Bosman, S. E. I.",
+                    "Brandt, W. N.",
+                    "De Cicco, D.",
+                    "Czerny, B.",
+                    "Fatovi\u0107, M.",
+                    "Ichikawa, K.",
+                    "Ili\u0107, D.",
+                    "Kova\u010devi\u0107, A. B.",
+                    "Li, G.",
+                    "Liao, M.",
+                    "Rojas-Lilay\u00fa, A.",
+                    "Marculewicz, M.",
+                    "Marsango, D.",
+                    "Mazzucchelli, C.",
+                    "Mkrtchyan, T.",
+                    "Panda, S.",
+                    "Peca, A.",
+                    "Rani, B.",
+                    "Ricci, C.",
+                    "Richards, G. T.",
+                    "Salvato, M.",
+                    "Schneider, D. P.",
+                    "Temple, M. J.",
+                    "Tombesi, F.",
+                    "Yu, W.",
+                    "Yoon, I.",
+                    "Zou, F."
+                ],
+                "date": "2026-04-01T00:00:00Z",
+                "title": [
+                    "VAR-PZ: Constraining the photometric redshifts of quasars using variability"
                 ],
                 "publisher": "EDP"
             },
@@ -978,104 +978,6 @@
                 "publisher": "EDP"
             },
             {
-                "bibcode": "2026ApJ..1000..165L",
-                "citation_count": 10,
-                "author": [
-                    "Li, Guodong",
-                    "Assef, Roberto J.",
-                    "Brandt, W. N.",
-                    "Temple, Matthew J.",
-                    "Bauer, Franz E.",
-                    "Marculewicz, Marcin",
-                    "Panda, Swayamtrupta",
-                    "Peca, Alessandro",
-                    "Ricci, Claudio",
-                    "Richards, Gordon T.",
-                    "Satheesh-Sheeba, Sarath",
-                    "Tsai, Chao-Wei",
-                    "Wu, Jingwen",
-                    "Yoon, Ilsang"
-                ],
-                "date": "2026-04-01T00:00:00Z",
-                "title": [
-                    "Predicting Quasar Counts Detectable in the LSST Survey"
-                ],
-                "publisher": "IOP"
-            },
-            {
-                "bibcode": "2025ApJ...982..134T",
-                "citation_count": 3,
-                "author": [
-                    "Tokayer, Yarone M.",
-                    "Koss, Michael J.",
-                    "Urry, C. Megan",
-                    "Natarajan, Priyamvada",
-                    "Mushotzky, Richard",
-                    "Balokovi\u0107, Mislav",
-                    "Bauer, Franz E.",
-                    "Boorman, Peter",
-                    "Peca, Alessandro",
-                    "Ricci, Claudio",
-                    "Ricci, Federica",
-                    "Stern, Daniel",
-                    "Treister, Ezequiel",
-                    "Trakhtenbrot, Benny"
-                ],
-                "date": "2025-04-01T00:00:00Z",
-                "title": [
-                    "BASS. XLV. Quantifying Active Galactic Nuclei Selection Effects in the Chandra COSMOS-legacy Survey with BASS"
-                ],
-                "publisher": "IOP"
-            },
-            {
-                "bibcode": "2023A&A...676A..49S",
-                "citation_count": 22,
-                "author": [
-                    "Signorini, Matilde",
-                    "Marchesi, Stefano",
-                    "Gilli, Roberto",
-                    "Brusa, Marcella",
-                    "Comastri, Andrea",
-                    "D'Amato, Quirino",
-                    "Iwasawa, Kazushi",
-                    "Lanzuisi, Giorgio",
-                    "Mazzolari, Giovanni",
-                    "Mignoli, Marco",
-                    "Peca, Alessandro",
-                    "Prandoni, Isabella",
-                    "Tozzi, Paolo",
-                    "Vignali, Cristian",
-                    "Vito, Fabio",
-                    "Norman, Colin"
-                ],
-                "date": "2023-08-01T00:00:00Z",
-                "title": [
-                    "X-ray properties and obscured fraction of AGN in the J1030 Chandra field"
-                ],
-                "publisher": "EDP"
-            },
-            {
-                "bibcode": "2025ApJ...992L..27T",
-                "citation_count": 7,
-                "author": [
-                    "Trakhtenbrot, Benny",
-                    "Ricci, Claudio",
-                    "Treister, Ezequiel",
-                    "Koss, Michael J.",
-                    "Mushotzky, Richard",
-                    "Oh, Kyuseok",
-                    "Peca, Alessandro",
-                    "Bauer, Franz E.",
-                    "Gupta, Kriti Kamal",
-                    "Reiss, Tomer"
-                ],
-                "date": "2025-10-01T00:00:00Z",
-                "title": [
-                    "Insights for Early Massive Black Hole Growth from JWST Detection of the [Ne v] \u03bb3427 Emission Line"
-                ],
-                "publisher": "IOP"
-            },
-            {
                 "bibcode": "2023A&A...672A.179B",
                 "citation_count": 6,
                 "author": [
@@ -1107,6 +1009,104 @@
                     "AGN feedback in an infant galaxy cluster: LOFAR-Chandra view of the giant FRII radio galaxy J103025+052430 at z = 1.7"
                 ],
                 "publisher": "EDP"
+            },
+            {
+                "bibcode": "2023A&A...676A..49S",
+                "citation_count": 22,
+                "author": [
+                    "Signorini, Matilde",
+                    "Marchesi, Stefano",
+                    "Gilli, Roberto",
+                    "Brusa, Marcella",
+                    "Comastri, Andrea",
+                    "D'Amato, Quirino",
+                    "Iwasawa, Kazushi",
+                    "Lanzuisi, Giorgio",
+                    "Mazzolari, Giovanni",
+                    "Mignoli, Marco",
+                    "Peca, Alessandro",
+                    "Prandoni, Isabella",
+                    "Tozzi, Paolo",
+                    "Vignali, Cristian",
+                    "Vito, Fabio",
+                    "Norman, Colin"
+                ],
+                "date": "2023-08-01T00:00:00Z",
+                "title": [
+                    "X-ray properties and obscured fraction of AGN in the J1030 Chandra field"
+                ],
+                "publisher": "EDP"
+            },
+            {
+                "bibcode": "2025ApJ...982..134T",
+                "citation_count": 3,
+                "author": [
+                    "Tokayer, Yarone M.",
+                    "Koss, Michael J.",
+                    "Urry, C. Megan",
+                    "Natarajan, Priyamvada",
+                    "Mushotzky, Richard",
+                    "Balokovi\u0107, Mislav",
+                    "Bauer, Franz E.",
+                    "Boorman, Peter",
+                    "Peca, Alessandro",
+                    "Ricci, Claudio",
+                    "Ricci, Federica",
+                    "Stern, Daniel",
+                    "Treister, Ezequiel",
+                    "Trakhtenbrot, Benny"
+                ],
+                "date": "2025-04-01T00:00:00Z",
+                "title": [
+                    "BASS. XLV. Quantifying Active Galactic Nuclei Selection Effects in the Chandra COSMOS-legacy Survey with BASS"
+                ],
+                "publisher": "IOP"
+            },
+            {
+                "bibcode": "2026ApJ..1000..165L",
+                "citation_count": 10,
+                "author": [
+                    "Li, Guodong",
+                    "Assef, Roberto J.",
+                    "Brandt, W. N.",
+                    "Temple, Matthew J.",
+                    "Bauer, Franz E.",
+                    "Marculewicz, Marcin",
+                    "Panda, Swayamtrupta",
+                    "Peca, Alessandro",
+                    "Ricci, Claudio",
+                    "Richards, Gordon T.",
+                    "Satheesh-Sheeba, Sarath",
+                    "Tsai, Chao-Wei",
+                    "Wu, Jingwen",
+                    "Yoon, Ilsang"
+                ],
+                "date": "2026-04-01T00:00:00Z",
+                "title": [
+                    "Predicting Quasar Counts Detectable in the LSST Survey"
+                ],
+                "publisher": "IOP"
+            },
+            {
+                "bibcode": "2025ApJ...992L..27T",
+                "citation_count": 7,
+                "author": [
+                    "Trakhtenbrot, Benny",
+                    "Ricci, Claudio",
+                    "Treister, Ezequiel",
+                    "Koss, Michael J.",
+                    "Mushotzky, Richard",
+                    "Oh, Kyuseok",
+                    "Peca, Alessandro",
+                    "Bauer, Franz E.",
+                    "Gupta, Kriti Kamal",
+                    "Reiss, Tomer"
+                ],
+                "date": "2025-10-01T00:00:00Z",
+                "title": [
+                    "Insights for Early Massive Black Hole Growth from JWST Detection of the [Ne v] \u03bb3427 Emission Line"
+                ],
+                "publisher": "IOP"
             },
             {
                 "bibcode": "2026A&A...713A.139M",
@@ -1142,29 +1142,6 @@
                     "Radio selection of heavily obscured AGN in the J1030 field: Unraveling a missing Compton-thick population"
                 ],
                 "publisher": "EDP"
-            },
-            {
-                "bibcode": "2021ApJ...906...90P",
-                "citation_count": 30,
-                "author": [
-                    "Peca, Alessandro",
-                    "Vignali, Cristian",
-                    "Gilli, Roberto",
-                    "Mignoli, Marco",
-                    "Nanni, Riccardo",
-                    "Marchesi, Stefano",
-                    "Bolzonella, Micol",
-                    "Brusa, Marcella",
-                    "Cappelluti, Nico",
-                    "Comastri, Andrea",
-                    "Lanzuisi, Giorgio",
-                    "Vito, Fabio"
-                ],
-                "date": "2021-01-01T00:00:00Z",
-                "title": [
-                    "X-Ray Redshifts for Obscured AGN: A Case Study in the J1030 Deep Field"
-                ],
-                "publisher": "IOP"
             },
             {
                 "bibcode": "2026arXiv260904322P",
@@ -1243,7 +1220,78 @@
                 "title": [
                     "No evolution in the number density of little red dots from cosmic dawn to cosmic noon"
                 ],
-                "citation_count": 8
+                "citation_count": 10
+            },
+            {
+                "bibcode": "2021ApJ...906...90P",
+                "citation_count": 30,
+                "author": [
+                    "Peca, Alessandro",
+                    "Vignali, Cristian",
+                    "Gilli, Roberto",
+                    "Mignoli, Marco",
+                    "Nanni, Riccardo",
+                    "Marchesi, Stefano",
+                    "Bolzonella, Micol",
+                    "Brusa, Marcella",
+                    "Cappelluti, Nico",
+                    "Comastri, Andrea",
+                    "Lanzuisi, Giorgio",
+                    "Vito, Fabio"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "title": [
+                    "X-Ray Redshifts for Obscured AGN: A Case Study in the J1030 Deep Field"
+                ],
+                "publisher": "IOP"
+            },
+            {
+                "bibcode": "2026ApJ...999L..11D",
+                "citation_count": 2,
+                "author": [
+                    "Droguett-Callejas, Macarena",
+                    "Treister, Ezequiel",
+                    "Barcos-Mu\u00f1oz, Loreto",
+                    "Johnstone, Makoto",
+                    "Bauer, Franz E.",
+                    "Kawamuro, Taiki",
+                    "Torres-Alb\u00e0, N\u00faria",
+                    "Ricci, Claudio",
+                    "Koss, Michael",
+                    "Song, Yiqing",
+                    "Peca, Alessandro",
+                    "Evans, Aaron",
+                    "Gonz\u00e1lez, Jorge"
+                ],
+                "date": "2026-03-01T00:00:00Z",
+                "title": [
+                    "Probing Heavily Obscured Active Galactic Nuclei in Major Galaxy Mergers Using the Millimeter\u2500X-Ray Correlation"
+                ],
+                "publisher": "IOP"
+            },
+            {
+                "bibcode": "2025A&A...701A..45M",
+                "author": [
+                    "Mhatre, A.",
+                    "Powell, M. C.",
+                    "Yuan, S.",
+                    "Allen, S. W.",
+                    "Caglar, T.",
+                    "Koss, M.",
+                    "del Moral-Castro, I.",
+                    "Oh, K.",
+                    "Peca, A.",
+                    "Ricci, C.",
+                    "Ricci, F.",
+                    "Rojas, A.",
+                    "Signorini, M."
+                ],
+                "date": "2025-09-01T00:00:00Z",
+                "title": [
+                    "Active galactic nuclei with massive black holes have closer galactic neighbors: k-nearest-neighbor statistics of an unbiased sample at z \u223c 0.03"
+                ],
+                "publisher": "EDP",
+                "citation_count": 1
             },
             {
                 "bibcode": "2023A&A...673A..97M",
@@ -1273,56 +1321,7 @@
                 "publisher": "EDP"
             },
             {
-                "bibcode": "2026ApJ...999L..11D",
-                "citation_count": 2,
-                "author": [
-                    "Droguett-Callejas, Macarena",
-                    "Treister, Ezequiel",
-                    "Barcos-Mu\u00f1oz, Loreto",
-                    "Johnstone, Makoto",
-                    "Bauer, Franz E.",
-                    "Kawamuro, Taiki",
-                    "Torres-Alb\u00e0, N\u00faria",
-                    "Ricci, Claudio",
-                    "Koss, Michael",
-                    "Song, Yiqing",
-                    "Peca, Alessandro",
-                    "Evans, Aaron",
-                    "Gonz\u00e1lez, Jorge"
-                ],
-                "date": "2026-03-01T00:00:00Z",
-                "title": [
-                    "Probing Heavily Obscured Active Galactic Nuclei in Major Galaxy Mergers Using the Millimeter\u2500X-Ray Correlation"
-                ],
-                "publisher": "IOP"
-            },
-            {
-                "bibcode": "2025A&A...701A..45M",
-                "citation_count": 1,
-                "author": [
-                    "Mhatre, A.",
-                    "Powell, M. C.",
-                    "Yuan, S.",
-                    "Allen, S. W.",
-                    "Caglar, T.",
-                    "Koss, M.",
-                    "del Moral-Castro, I.",
-                    "Oh, K.",
-                    "Peca, A.",
-                    "Ricci, C.",
-                    "Ricci, F.",
-                    "Rojas, A.",
-                    "Signorini, M."
-                ],
-                "date": "2025-09-01T00:00:00Z",
-                "title": [
-                    "Active galactic nuclei with massive black holes have closer galactic neighbors: k-nearest-neighbor statistics of an unbiased sample at z \u223c 0.03"
-                ],
-                "publisher": "EDP"
-            },
-            {
                 "bibcode": "2026A&A...710A...9S",
-                "citation_count": 0,
                 "author": [
                     "Signorini, Matilde",
                     "Ricci, Federica",
@@ -1349,6 +1348,37 @@
                 "date": "2026-05-01T00:00:00Z",
                 "title": [
                     "BASS: LV. Connecting X-ray variability with physical properties of active galactic nuclei and a new path to cosmological distances"
+                ],
+                "publisher": "EDP",
+                "citation_count": 0
+            },
+            {
+                "bibcode": "2020A&A...641L...6D",
+                "citation_count": 21,
+                "author": [
+                    "D'Amato, Q.",
+                    "Gilli, R.",
+                    "Prandoni, I.",
+                    "Vignali, C.",
+                    "Massardi, M.",
+                    "Mignoli, M.",
+                    "Cucciati, O.",
+                    "Morishita, T.",
+                    "Decarli, R.",
+                    "Brusa, M.",
+                    "Calura, F.",
+                    "Balmaverde, B.",
+                    "Chiaberge, M.",
+                    "Liuzzo, E.",
+                    "Nanni, R.",
+                    "Peca, A.",
+                    "Pensabene, A.",
+                    "Tozzi, P.",
+                    "Norman, C."
+                ],
+                "date": "2020-09-01T00:00:00Z",
+                "title": [
+                    "Discovery of molecular gas fueling galaxy growth in a protocluster at z = 1.7"
                 ],
                 "publisher": "EDP"
             },
@@ -1385,49 +1415,37 @@
                 "publisher": "EDP"
             },
             {
-                "bibcode": "2020A&A...641L...6D",
-                "citation_count": 21,
+                "bibcode": "2026A&A...708A.268K",
+                "citation_count": 0,
                 "author": [
-                    "D'Amato, Q.",
-                    "Gilli, R.",
-                    "Prandoni, I.",
-                    "Vignali, C.",
-                    "Massardi, M.",
-                    "Mignoli, M.",
-                    "Cucciati, O.",
-                    "Morishita, T.",
-                    "Decarli, R.",
-                    "Brusa, M.",
-                    "Calura, F.",
-                    "Balmaverde, B.",
-                    "Chiaberge, M.",
-                    "Liuzzo, E.",
-                    "Nanni, R.",
-                    "Peca, A.",
-                    "Pensabene, A.",
-                    "Tozzi, P.",
-                    "Norman, C."
+                    "Kim, Jeein",
+                    "Chung, Aeree",
+                    "Wong, Oiwei Ivy",
+                    "Baek, Junhyun",
+                    "Murugeshan, Chandrashekar",
+                    "Koss, Michael J.",
+                    "Oh, Kyuseok",
+                    "Bauer, Franz Erik",
+                    "Chang, Chin-Shin",
+                    "Diaz, Yaherlyn",
+                    "Ichikawa, Kohei",
+                    "Kakkad, Darshan",
+                    "Kim, Minjin",
+                    "Magno, Macon",
+                    "del Moral-Castro, Ignacio",
+                    "Mushotzky, Richard",
+                    "Peca, Alessandro",
+                    "Ricci, Claudio",
+                    "Signorini, Matilde",
+                    "Parra Tello, Miguel",
+                    "Trakhtenbrot, Benny",
+                    "Woo, Jong-Hak"
                 ],
-                "date": "2020-09-01T00:00:00Z",
+                "date": "2026-04-01T00:00:00Z",
                 "title": [
-                    "Discovery of molecular gas fueling galaxy growth in a protocluster at z = 1.7"
+                    "BASS: LI. Cool gas supply of HI-massive local Seyfert galaxies"
                 ],
                 "publisher": "EDP"
-            },
-            {
-                "bibcode": "2026ApJ...997..342F",
-                "citation_count": 2,
-                "author": [
-                    "Fukumura, Keigo",
-                    "Peca, Alessandro",
-                    "Serafinelli, Roberto",
-                    "Dadina, Mauro"
-                ],
-                "date": "2026-02-01T00:00:00Z",
-                "title": [
-                    "Implications of Nonequatorial Relativistic Accretion Flows for Ultrafast Inflows in Active Galactic Nuclei"
-                ],
-                "publisher": "IOP"
             },
             {
                 "bibcode": "2026ApJ...997..366K",
@@ -1462,53 +1480,19 @@
                 "publisher": "IOP"
             },
             {
-                "bibcode": "2026A&A...708A.268K",
-                "citation_count": 0,
+                "bibcode": "2026ApJ...997..342F",
+                "citation_count": 2,
                 "author": [
-                    "Kim, Jeein",
-                    "Chung, Aeree",
-                    "Wong, Oiwei Ivy",
-                    "Baek, Junhyun",
-                    "Murugeshan, Chandrashekar",
-                    "Koss, Michael J.",
-                    "Oh, Kyuseok",
-                    "Bauer, Franz Erik",
-                    "Chang, Chin-Shin",
-                    "Diaz, Yaherlyn",
-                    "Ichikawa, Kohei",
-                    "Kakkad, Darshan",
-                    "Kim, Minjin",
-                    "Magno, Macon",
-                    "del Moral-Castro, Ignacio",
-                    "Mushotzky, Richard",
+                    "Fukumura, Keigo",
                     "Peca, Alessandro",
-                    "Ricci, Claudio",
-                    "Signorini, Matilde",
-                    "Parra Tello, Miguel",
-                    "Trakhtenbrot, Benny",
-                    "Woo, Jong-Hak"
+                    "Serafinelli, Roberto",
+                    "Dadina, Mauro"
                 ],
-                "date": "2026-04-01T00:00:00Z",
+                "date": "2026-02-01T00:00:00Z",
                 "title": [
-                    "BASS: LI. Cool gas supply of HI-massive local Seyfert galaxies"
+                    "Implications of Nonequatorial Relativistic Accretion Flows for Ultrafast Inflows in Active Galactic Nuclei"
                 ],
-                "publisher": "EDP"
-            },
-            {
-                "bibcode": "2024Univ...10..245P",
-                "citation_count": 7,
-                "author": [
-                    "Peca, Alessandro",
-                    "Cappelluti, Nico",
-                    "Marchesi, Stefano",
-                    "Hodges-Kluck, Edmund",
-                    "Foord, Adi"
-                ],
-                "date": "2024-06-01T00:00:00Z",
-                "title": [
-                    "X-ray Redshifts for Obscured Active Galactic Nuclei with AXIS Deep and Intermediate Surveys"
-                ],
-                "publisher": "MDPI"
+                "publisher": "IOP"
             },
             {
                 "bibcode": "2026ApJ..1002..130D",
@@ -1560,6 +1544,70 @@
                 "publisher": "IOP"
             },
             {
+                "bibcode": "2019A&A...631L..10D",
+                "author": [
+                    "Decarli, Roberto",
+                    "Mignoli, Marco",
+                    "Gilli, Roberto",
+                    "Balmaverde, Barbara",
+                    "Brusa, Marcella",
+                    "Cappelluti, Nico",
+                    "Comastri, Andrea",
+                    "Nanni, Riccardo",
+                    "Peca, Alessandro",
+                    "Pensabene, Antonio",
+                    "Vanzella, Eros",
+                    "Vignali, Cristian"
+                ],
+                "date": "2019-11-01T00:00:00Z",
+                "title": [
+                    "Testing the paradigm: First spectroscopic evidence of a quasar-galaxy Mpc-scale association at cosmic dawn"
+                ],
+                "publisher": "EDP",
+                "citation_count": 12
+            },
+            {
+                "bibcode": "2024Univ...10..245P",
+                "author": [
+                    "Peca, Alessandro",
+                    "Cappelluti, Nico",
+                    "Marchesi, Stefano",
+                    "Hodges-Kluck, Edmund",
+                    "Foord, Adi"
+                ],
+                "date": "2024-06-01T00:00:00Z",
+                "title": [
+                    "X-ray Redshifts for Obscured Active Galactic Nuclei with AXIS Deep and Intermediate Surveys"
+                ],
+                "publisher": "MDPI",
+                "citation_count": 7
+            },
+            {
+                "bibcode": "2020ApJ...903..106C",
+                "citation_count": 8,
+                "author": [
+                    "Cooke, Kevin C.",
+                    "Kirkpatrick, Allison",
+                    "Estrada, Michael",
+                    "Messias, Hugo",
+                    "Peca, Alessandro",
+                    "Cappelluti, Nico",
+                    "Ananna, Tonima Tasnim",
+                    "Brewster, Jason",
+                    "Glikman, Eilat",
+                    "LaMassa, Stephanie",
+                    "Daisy Leung, T. K.",
+                    "Trump, Jonathan R.",
+                    "Jane Turner, Tracey",
+                    "Urry, C. Megan"
+                ],
+                "date": "2020-11-01T00:00:00Z",
+                "title": [
+                    "Dying of the Light: An X-Ray Fading Cold Quasar at z \u223c 0.405"
+                ],
+                "publisher": "IOP"
+            },
+            {
                 "bibcode": "2021A&A...656A.117M",
                 "citation_count": 8,
                 "author": [
@@ -1597,56 +1645,7 @@
                 "publisher": "EDP"
             },
             {
-                "bibcode": "2020ApJ...903..106C",
-                "citation_count": 8,
-                "author": [
-                    "Cooke, Kevin C.",
-                    "Kirkpatrick, Allison",
-                    "Estrada, Michael",
-                    "Messias, Hugo",
-                    "Peca, Alessandro",
-                    "Cappelluti, Nico",
-                    "Ananna, Tonima Tasnim",
-                    "Brewster, Jason",
-                    "Glikman, Eilat",
-                    "LaMassa, Stephanie",
-                    "Daisy Leung, T. K.",
-                    "Trump, Jonathan R.",
-                    "Jane Turner, Tracey",
-                    "Urry, C. Megan"
-                ],
-                "date": "2020-11-01T00:00:00Z",
-                "title": [
-                    "Dying of the Light: An X-Ray Fading Cold Quasar at z \u223c 0.405"
-                ],
-                "publisher": "IOP"
-            },
-            {
-                "bibcode": "2019A&A...631L..10D",
-                "citation_count": 12,
-                "author": [
-                    "Decarli, Roberto",
-                    "Mignoli, Marco",
-                    "Gilli, Roberto",
-                    "Balmaverde, Barbara",
-                    "Brusa, Marcella",
-                    "Cappelluti, Nico",
-                    "Comastri, Andrea",
-                    "Nanni, Riccardo",
-                    "Peca, Alessandro",
-                    "Pensabene, Antonio",
-                    "Vanzella, Eros",
-                    "Vignali, Cristian"
-                ],
-                "date": "2019-11-01T00:00:00Z",
-                "title": [
-                    "Testing the paradigm: First spectroscopic evidence of a quasar-galaxy Mpc-scale association at cosmic dawn"
-                ],
-                "publisher": "EDP"
-            },
-            {
                 "bibcode": "2021Galax...9..115D",
-                "citation_count": 4,
                 "author": [
                     "D'Amato, Quirino",
                     "Prandoni, Isabella",
@@ -1665,35 +1664,8 @@
                 "title": [
                     "Multi-Wavelength Study of a Proto-BCG at z = 1.7"
                 ],
-                "publisher": "MDPI"
-            },
-            {
-                "bibcode": "2026arXiv261010755Z",
-                "author": [
-                    "Zou, Fan",
-                    "Brandt, W. N.",
-                    "Gallo, Elena",
-                    "Bauer, Franz E.",
-                    "Bongiorno, Angela",
-                    "Burke, Colin J.",
-                    "Graham, Alister W.",
-                    "Guo, Hengxiao",
-                    "Hern\u00e1ndez-Garc\u00eda, Lorena",
-                    "Marculewicz, Marcin",
-                    "Nguyen, Dieu D.",
-                    "Panda, Swayamtrupta",
-                    "Peca, Alessandro",
-                    "Rani, Bindu",
-                    "Ricci, Claudio",
-                    "Shemmer, Ohad",
-                    "Tee, Wei Leong",
-                    "Yu, Zhibo"
-                ],
-                "date": "2026-10-01T00:00:00Z",
-                "title": [
-                    "Pushing Variability Searches to Extreme Dwarf Galaxies with the Vera C. Rubin Observatory Data Preview 2"
-                ],
-                "citation_count": 0
+                "publisher": "MDPI",
+                "citation_count": 4
             },
             {
                 "bibcode": "2026ApJ..1002..106A",
@@ -1727,23 +1699,36 @@
                 "publisher": "IOP"
             },
             {
-                "bibcode": "2022ApJ...936...39S",
-                "citation_count": 4,
+                "bibcode": "2026arXiv261010755Z",
                 "author": [
-                    "Sicilian, Dominic",
-                    "Civano, Francesca",
-                    "Cappelluti, Nico",
-                    "Buchner, Johannes",
-                    "Peca, Alessandro"
+                    "Zou, Fan",
+                    "Brandt, W. N.",
+                    "Gallo, Elena",
+                    "Bauer, Franz E.",
+                    "Bongiorno, Angela",
+                    "Burke, Colin J.",
+                    "Graham, Alister W.",
+                    "Guo, Hengxiao",
+                    "Hern\u00e1ndez-Garc\u00eda, Lorena",
+                    "Marculewicz, Marcin",
+                    "Nguyen, Dieu D.",
+                    "Panda, Swayamtrupta",
+                    "Peca, Alessandro",
+                    "Rani, Bindu",
+                    "Ricci, Claudio",
+                    "Shemmer, Ohad",
+                    "Tee, Wei Leong",
+                    "Yu, Zhibo"
                 ],
-                "date": "2022-09-01T00:00:00Z",
+                "date": "2026-10-01T00:00:00Z",
                 "title": [
-                    "X-Ray Redshifts of Obscured Chandra Source Catalog Active Galactic Nuclei"
+                    "Pushing Variability Searches to Extreme Dwarf Galaxies with the Vera C. Rubin Observatory Data Preview 2"
                 ],
-                "publisher": "IOP"
+                "citation_count": 0
             },
             {
-                "bibcode": "2026arXiv260903019P",
+                "bibcode": "2026ApJ..1011...25P",
+                "citation_count": 1,
                 "author": [
                     "Peca, Alessandro",
                     "Koss, Michael J.",
@@ -1759,11 +1744,11 @@
                     "Mushotzky, Richard",
                     "D'Amato, Quirino"
                 ],
-                "date": "2026-09-01T00:00:00Z",
+                "date": "2026-11-01T00:00:00Z",
                 "title": [
-                    "Multi-epoch Detection of an Ultra-fast Inflow in ESP 39607: Evidence for an Accretion Cascade"
+                    "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
                 ],
-                "citation_count": 1
+                "publisher": "IOP"
             },
             {
                 "bibcode": "2026arXiv260716434S",
@@ -1818,8 +1803,23 @@
                 "citation_count": 0
             },
             {
+                "bibcode": "2022ApJ...936...39S",
+                "citation_count": 4,
+                "author": [
+                    "Sicilian, Dominic",
+                    "Civano, Francesca",
+                    "Cappelluti, Nico",
+                    "Buchner, Johannes",
+                    "Peca, Alessandro"
+                ],
+                "date": "2022-09-01T00:00:00Z",
+                "title": [
+                    "X-Ray Redshifts of Obscured Chandra Source Catalog Active Galactic Nuclei"
+                ],
+                "publisher": "IOP"
+            },
+            {
                 "bibcode": "2026A&A...715A.271D",
-                "citation_count": 1,
                 "author": [
                     "D'Amato, Q.",
                     "Mannucci, F.",
@@ -1854,7 +1854,8 @@
                 "title": [
                     "LoTSS of dual AGN: Enhanced detectability and prospects for a systematic search"
                 ],
-                "publisher": "EDP"
+                "publisher": "EDP",
+                "citation_count": 1
             },
             {
                 "bibcode": "2021arXiv211214401C",
@@ -1870,33 +1871,10 @@
                     "Lie Groups and Propagators Exemplified"
                 ],
                 "citation_count": 2
-            },
-            {
-                "bibcode": "2026ApJ..1011...25P",
-                "author": [
-                    "Peca, Alessandro",
-                    "Koss, Michael J.",
-                    "Serafinelli, Roberto",
-                    "Urry, C. Megan",
-                    "Ricci, Claudio",
-                    "Fukumura, Keigo",
-                    "Gaspari, Massimo",
-                    "Kammoun, Elias",
-                    "Tortosa, Alessia",
-                    "Cerini, Giulia",
-                    "Boorman, Peter G.",
-                    "Mushotzky, Richard",
-                    "D'Amato, Quirino"
-                ],
-                "date": "2026-11-01T00:00:00Z",
-                "title": [
-                    "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
-                ],
-                "publisher": "IOP"
             }
         ]
     },
-    "allocatedBytes": 50279280,
+    "allocatedBytes": 46868192,
     "filtered": "true",
     "access_modality": "api"
 }
