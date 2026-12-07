@@ -1,12 +1,12 @@
 {
     "responseHeader": {
         "status": 0,
-        "QTime": 458,
+        "QTime": 707,
         "params": {
             "q": "first_author:peca, alessandro",
             "fl": "title,author,date,citation_count,bibcode,publisher",
             "start": "0",
-            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b0df561-26226a9d0690bd95576e2beb",
+            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b1735db-4da2f402526cf95a0481ed22",
             "rows": "200",
             "wt": "json"
         }
@@ -200,7 +200,6 @@
             },
             {
                 "bibcode": "2026ApJ..1011...25P",
-                "citation_count": 1,
                 "author": [
                     "Peca, Alessandro",
                     "Koss, Michael J.",
@@ -220,11 +219,12 @@
                 "title": [
                     "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
                 ],
-                "publisher": "IOP"
+                "publisher": "IOP",
+                "citation_count": 1
             }
         ]
     },
-    "allocatedBytes": 50514208,
+    "allocatedBytes": 48849336,
     "filtered": "true",
     "access_modality": "api"
 }
