@@ -126,6 +126,40 @@
                 font-weight: 500;
             }
 
+            .changelog {
+                max-width: 900px;
+                margin: 0 auto 2.5rem;
+                border: 1px solid #e2e8f0;
+                border-radius: 8px;
+                background: #f8fafc;
+                padding: 0.75rem 1.25rem;
+            }
+            .changelog summary {
+                cursor: pointer;
+                font-weight: 600;
+                color: #1f2937;
+            }
+            .changelog h3 {
+                font-size: 1.05em;
+                margin: 1.25rem 0 0.25rem;
+                padding-bottom: 0.25rem;
+                border-bottom: 1px solid #e2e8f0;
+                color: #1f2937;
+            }
+            .changelog h4 {
+                font-size: 0.95em;
+                margin: 0.9rem 0 0.35rem;
+                color: #374151;
+            }
+            .changelog ul {
+                margin: 0;
+                padding-left: 1.25rem;
+                line-height: 1.55;
+            }
+            .changelog code {
+                font-size: 0.9em;
+            }
+
             /* Floating shortcuts that stay put while scrolling. */
             .float-nav {
                 position: fixed;
@@ -177,9 +211,9 @@
     <main>
         <section id="preview-content">
             <p style="text-align: center;">Reference material for the AGN-DB catalog.</p>
-            <p style="text-align: center;">The central AGN-DB website is hosted at
-                <a href="https://agndb.physics.miami.edu/" target="_blank" rel="noopener">agndb.physics.miami.edu</a>.
-                This page is the alternative link, and it will be updated more frequently.</p>
+            <p style="text-align: center;">Here you will find the latest AGN-DB release, its documentation and the interactive catalog visualizer.
+                AGN-DB is also hosted by the University of Miami at
+                <a href="https://agndb.physics.miami.edu/" target="_blank" rel="noopener">agndb.physics.miami.edu</a>.</p>
             <p class="preview-note" style="text-align: center;">If you have any comments, you're more than welcome to reach out, <a href="mailto:peca.alessandro@gmail.com">get in touch</a>!</p>
             
             <p class="citation-note">If you make use of this catalog, please cite:<br>
@@ -203,6 +237,49 @@
                 </span>
             </nav>
             <p class="preview-note" style="text-align: center;">A decryption key is required to access the catalog file. Contact Alessandro Peca directly to obtain it.</p>
+
+            <details class="changelog" id="what-changed">
+                <summary>Catalog updates</summary>
+
+                <h3>November 2026 &middot; v1.0.1</h3>
+
+                <h4>New columns</h4>
+                <ul>
+                    <li><code>f_phot_Z_discrepant</code>: flags sources whose photometric redshifts disagree by more than 0.15(1+z).</li>
+                    <li>72 linear flux-density columns in mJy (<code>X_mJy_merged</code>, <code>e_X_mJy_merged</code>) for the UV-to-radio bands.</li>
+                    <li>LoTSS DR2 spectroscopic classes (HERG, LERG, RQAGN, SFG) in <code>spec_class_all</code> / <code>spec_class_sub_all</code>.</li>
+                </ul>
+
+                <h4>Corrected values</h4>
+                <ul>
+                    <li>Gaia G, BP, RP: Vega-to-AB conversion corrected (new offsets +0.114, +0.016, +0.356 mag).</li>
+                    <li>Stripe 82X J, H, K: the catalog values are already AB and are no longer converted.</li>
+                    <li>C-COSMOS: 3.6&nbsp;&micro;m values are AB magnitudes (were read as &micro;Jy); hard and full-band X-ray fluxes moved to the 2&ndash;10&nbsp;keV (<code>xf9</code>) and 0.5&ndash;10&nbsp;keV (<code>xf4</code>) bands, from <code>xf11</code> and <code>xf7</code>.</li>
+                    <li>SQLS i band: read as AB (was Vega).</li>
+                    <li>SPIDERS (XMM Slew): fiber magnitudes no longer merged with model magnitudes.</li>
+                    <li>2QZ: 1.4&nbsp;GHz fluxes (were a factor of 10 too low) and positions (median shift 0.9&Prime;) now from the original catalogue.</li>
+                    <li>J1030: X-ray fluxes of undetected bands (upper limits) are no longer stored as detections.</li>
+                    <li>LoTSS DR2: the host-galaxy position, not the radio position, is used in the cross-matching.</li>
+                </ul>
+
+                <h4>New catalogs</h4>
+                <ul>
+                    <li>G4Jy (White et al. 2020a,b): 1,863 bright low-frequency radio sources, with 144&nbsp;MHz and 1.4&nbsp;GHz fluxes and host WISE magnitudes.</li>
+                    <li>1FLAT (Giommi et al. 2025): 4,898 Fermi-LAT high-latitude sources with blazar SED classes and &gamma;-ray fluxes.</li>
+                </ul>
+
+                <h4>Cross-matching</h4>
+                <ul>
+                    <li>Normalization of the relative match probability (<code>match_probability_relative</code>) corrected: each association is now normalized only against the competing associations that share a source with it, not against its whole spatial group. The accepted matches are unchanged; the quality tiers (<code>match_quality_tier</code>) are based on the corrected values.</li>
+                    <li><code>unsure</code> and <code>isolated</code> redefined: <code>unsure</code> = at least one candidate association with <code>match_probability</code> &ge; 0.1 was evaluated and none was accepted; <code>isolated</code> = no such candidate. The label refers to the association; the source is retained in either case.</li>
+                    <li>8,062,522 unique sources from 15,304,408 input entries in 120 catalogs. Of the 2,778,557 multi-catalog associations, 95.9% are <code>secure</code>, 1.3% <code>reliable</code> and 2.8% <code>possible</code>; the single-catalog sources are 38,420 <code>unsure</code> and 5,245,545 <code>isolated</code>.</li>
+                </ul>
+
+                <h3>September 2026 &middot; v1.0</h3>
+                <ul>
+                    <li>First public release of the catalog, described in Peca et al. 2026.</li>
+                </ul>
+            </details>
 
             <div class="embed-block" id="source-table-ref">
                 <h2>Source Catalogs</h2>
