@@ -1,5 +1,5 @@
 {
   "_comment": "Viewer data sources. 'pointsUrl' is a small precomputed file for the 3D point cloud (fast startup); 'url' is the full catalog, read for click-to-inspect, SED building and band overlays. Edit these to swap catalogs - no rebuild needed. Both must support HTTP range requests + CORS.",
-  "url": "https://huggingface.co/datasets/xPecax/agndb1p0_sept26/resolve/main/catalog_public_v3.parquet",
-  "pointsUrl": "https://huggingface.co/datasets/xPecax/agndb1p0_sept26/resolve/main/points_v3.parquet"
+  "url": "https://huggingface.co/datasets/xPecax/agndb1p0_sept26/resolve/main/catalog_public_v1p0p1.parquet",
+  "pointsUrl": "https://huggingface.co/datasets/xPecax/agndb1p0_sept26/resolve/main/points_v1p0p1.parquet"
 }
