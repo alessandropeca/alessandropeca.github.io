@@ -134,10 +134,51 @@
                 background: #f8fafc;
                 padding: 0.75rem 1.25rem;
             }
-            .changelog summary {
-                cursor: pointer;
+            .changelog-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 1rem;
+            }
+            /* Plain title, without the underline bar styles.css gives h2. */
+            .changelog-header h2::after {
+                content: none;
+            }
+            .changelog-header h2 {
+                margin: 0;
+                padding: 0;
+                text-align: left;
+                font-size: 1.05em;
                 font-weight: 600;
                 color: #1f2937;
+            }
+            .changelog-toggle {
+                flex-shrink: 0;
+                padding: 0.3rem 0.8rem;
+                background: #f1f5f9;
+                color: #374151;
+                border: 1px solid #e2e8f0;
+                border-radius: 8px;
+                font: inherit;
+                font-size: 0.85em;
+                font-weight: 500;
+                cursor: pointer;
+            }
+            .changelog-toggle:hover {
+                background: #e2e8f0;
+            }
+            /* About six lines, scrolling inside the box until expanded. */
+            .changelog-body {
+                max-height: 10.5rem;
+                overflow-y: auto;
+                margin-top: 0.5rem;
+                padding-right: 0.5rem;
+            }
+            .changelog.expanded .changelog-body {
+                max-height: none;
+            }
+            .changelog .changelog-body > h3:first-child {
+                margin-top: 0;
             }
             .changelog h3 {
                 font-size: 1.05em;
@@ -219,7 +260,7 @@
             <p class="citation-note">If you make use of this catalog, please cite:<br>
                 Peca, A., Cappelluti, N., Urry, C. M., et al. 2026
                 <span class="citation-links">
-                    <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260904322P" target="_blank" rel="noopener">ADS</a>
+                    <a href="https://scixplorer.org/abs/2026arXiv260904322P/abstract" target="_blank" rel="noopener">ADS/SciX</a>
                     &middot; <a href="https://arxiv.org/abs/2609.04322" target="_blank" rel="noopener">arXiv</a>
                 </span>
             </p>
@@ -237,8 +278,12 @@
                 </span>
             </nav>
 
-            <details class="changelog" id="what-changed">
-                <summary>Catalog updates</summary>
+            <div class="changelog" id="what-changed">
+                <div class="changelog-header">
+                    <h2>Catalog updates</h2>
+                    <button class="changelog-toggle" type="button" aria-expanded="false" aria-controls="changelog-body">Show all</button>
+                </div>
+                <div class="changelog-body" id="changelog-body" tabindex="0" role="region" aria-label="Catalog updates">
 
                 <h3>November 2026 &middot; v1.0.1</h3>
 
@@ -278,7 +323,8 @@
                 <ul>
                     <li>First public release of the catalog, described in Peca et al. 2026.</li>
                 </ul>
-            </details>
+                </div>
+            </div>
 
             <div class="embed-block" id="source-table-ref">
                 <h2>Source Catalogs</h2>
@@ -331,6 +377,15 @@
         }
 
         document.querySelectorAll("#preview-content iframe").forEach(autoResizeIframe);
+
+        const changelog = document.getElementById("what-changed");
+        const changelogToggle = changelog.querySelector(".changelog-toggle");
+        changelogToggle.addEventListener("click", () => {
+            const open = changelog.classList.toggle("expanded");
+            changelogToggle.textContent = open ? "Show less" : "Show all";
+            changelogToggle.setAttribute("aria-expanded", open);
+            if (!open) changelog.scrollIntoView({ block: "nearest" });
+        });
 
         const toTop = document.querySelector(".float-nav .to-top");
         toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
