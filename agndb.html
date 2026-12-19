@@ -3,8 +3,10 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="robots" content="noindex, nofollow">
-        <title>AGN-DB Preview | Alessandro Peca</title>
+        <meta name="description" content="The AGN Database (AGN-DB) v1.0.1: about 8.1 million active galactic nuclei and candidates from 120 catalogs, cross-matched from radio to gamma rays. Catalog download, column descriptions, classification scheme, source catalogs and a 3D catalog visualizer.">
+        <meta name="author" content="Alessandro Peca">
+        <link rel="canonical" href="https://alessandropeca.com/agndb.html">
+        <title>The AGN Database (AGN-DB) | Alessandro Peca</title>
         <link rel="icon" href="imgs/black_hole_icon.png" type="image/png">
         <link rel="stylesheet" href="styles.css">
         <style>
@@ -73,7 +75,7 @@
                 border-radius: 10px;
                 text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
             }
-            /* One download action, two mirrors: a label plus Link 1 | Link 2. */
+            /* One download action, three sources: a label plus Zenodo | MEGA | LSDB. */
             .download-group {
                 display: inline-flex;
                 align-items: stretch;
@@ -275,8 +277,9 @@
                 <a href="agndb_pages/universe/index.html" target="_blank" rel="noopener">Catalog Visualizer App</a>
                 <span class="download-group">
                     <span class="download-label">Download Catalog</span>
-                    <a href="https://mega.nz/file/x10QkJwA#9lw2POWOJiTbwiMd7CM66YkPRYEV7cDiDbExnmyklkI" target="_blank" rel="noopener">Link 1</a>
-                    <a href="https://drive.google.com/file/d/1jWb_8oA54wOdDxpPIGBWQBEGHbaCNzwr/view?usp=sharing" target="_blank" rel="noopener">Link 2</a>
+                    <a href="https://doi.org/10.5281/zenodo.24560010" target="_blank" rel="noopener" title="CSV catalog on Zenodo">Zenodo</a>
+                    <a href="https://mega.nz/file/x10QkJwA#9lw2POWOJiTbwiMd7CM66YkPRYEV7cDiDbExnmyklkI" target="_blank" rel="noopener" title="Zipped CSV catalog on MEGA">MEGA</a>
+                    <a href="https://data.lsdb.io/AGN-DB/AGN-DB/" target="_blank" rel="noopener" title="HATS catalog for querying with LSDB in Python">LSDB</a>
                 </span>
             </nav>
 

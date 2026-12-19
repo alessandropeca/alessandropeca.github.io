@@ -4,4 +4,8 @@
     <loc>https://alessandropeca.com/</loc>
     <changefreq>weekly</changefreq>
   </url>
+  <url>
+    <loc>https://alessandropeca.com/agndb.html</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
