@@ -1,12 +1,12 @@
 {
     "responseHeader": {
         "status": 0,
-        "QTime": 949,
+        "QTime": 563,
         "params": {
             "q": "first_author:peca, alessandro",
             "fl": "title,author,date,citation_count,bibcode,publisher",
             "start": "0",
-            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b20dd38-1e46b37c2f128d4b6089744f",
+            "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b297413-08e8e6062cfd49d152d0c187",
             "rows": "200",
             "wt": "json"
         }
@@ -18,6 +18,7 @@
         "docs": [
             {
                 "bibcode": "2026arXiv260904322P",
+                "citation_count": 1,
                 "author": [
                     "Peca, Alessandro",
                     "Cappelluti, Nico",
@@ -31,7 +32,10 @@
                     "Turner, Tracey Jane",
                     "Boorman, Peter G.",
                     "Ghosh, Aritra",
+                    "LaMassa, Stephanie",
+                    "Treister, Ezequiel",
                     "Auge, Connor",
+                    "Azadi, Mojegan",
                     "B\u00f6ttger, Rebeka L.",
                     "Foord, Adi",
                     "Galeazzi, Massimiliano",
@@ -39,7 +43,6 @@
                     "Warburton Kilmarrin, Iver",
                     "Kirkpatrick, Allison",
                     "Koss, Michael J.",
-                    "LaMassa, Stephanie",
                     "Mahmudunnobe, Md",
                     "Marchesi, Stefano",
                     "Marcotulli, Lea",
@@ -48,15 +51,15 @@
                     "Ogihara, Mitsunori",
                     "Powell, Meredith",
                     "Sanders, David",
+                    "Satheesh-Sheeba, Sarath",
                     "Sicilian, Dominic",
-                    "Tian, Chuan",
-                    "Treister, Ezequiel"
+                    "Tian, Chuan"
                 ],
                 "date": "2026-09-01T00:00:00Z",
                 "title": [
                     "AGN-DB: A Unified Multi-Wavelength Database of Active Galactic Nuclei"
                 ],
-                "citation_count": 1
+                "publisher": "arXiv"
             },
             {
                 "bibcode": "2025ApJ...990....3P",
@@ -95,6 +98,7 @@
             },
             {
                 "bibcode": "2023ApJ...943..162P",
+                "citation_count": 68,
                 "author": [
                     "Peca, Alessandro",
                     "Cappelluti, Nico",
@@ -115,8 +119,7 @@
                 "title": [
                     "On the Cosmic Evolution of AGN Obscuration and the X-Ray Luminosity Function: XMM-Newton and Chandra Spectral Analysis of the 31.3 deg<SUP>2</SUP> Stripe 82X"
                 ],
-                "publisher": "IOP",
-                "citation_count": 69
+                "publisher": "UChicago"
             },
             {
                 "bibcode": "2025ApJ...989...84P",
@@ -134,11 +137,10 @@
                     "NuSTAR Detection of an Absorption Feature in ESP 39607: Evidence for an Ultrafast Inflow?"
                 ],
                 "publisher": "IOP",
-                "citation_count": 9
+                "citation_count": 8
             },
             {
                 "bibcode": "2026ApJ..1011...25P",
-                "citation_count": 2,
                 "author": [
                     "Peca, Alessandro",
                     "Koss, Michael J.",
@@ -158,7 +160,8 @@
                 "title": [
                     "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
                 ],
-                "publisher": "IOP"
+                "publisher": "IOP",
+                "citation_count": 1
             },
             {
                 "bibcode": "2024ApJ...974..156P",
@@ -224,7 +227,7 @@
             }
         ]
     },
-    "allocatedBytes": 56530264,
+    "allocatedBytes": 48494248,
     "filtered": "true",
     "access_modality": "api"
 }
